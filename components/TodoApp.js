@@ -17,9 +17,11 @@ export default function TodoApp() {
     saveTodos(todos)
   }, [todos])
 
-  function handleAdd(text) {
-    setTodos(addTodo(todos, text))
-  }
+// components/TodoApp.js（変更部分）
+function handleAdd(text, options) {
+  setTodos(addTodo(todos, text, options))
+}
+
 
   function handleToggle(id) {
     setTodos(toggleTodo(todos, id))
