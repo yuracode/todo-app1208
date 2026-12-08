@@ -1,5 +1,6 @@
 # todo-app（Phase 3 完成版）
 
+こんにちは
 「Webフロントエンド」授業 Phase 1（コマ1〜6）の完成版 TODO アプリです。
 Next.js（App Router）で作っています。
 
